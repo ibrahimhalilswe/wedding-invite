@@ -1,16 +1,46 @@
-# React + Vite
+# wedding-invite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React ve Vite ile geliştirilmiş, animasyonlu dijital düğün davetiyesi. Karşılama modalından başlayıp geri sayım, davet mesajı, kıyafet kodu (dress code), program (timeline), müzik çalar ve katılım bildirimi (RSVP) bölümlerini içeren tek sayfalık bir deneyim sunar.
 
-Currently, two official plugins are available:
+## Bölümler
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Bileşen | Açıklama |
+|---|---|
+| `WelcomeModal` | Sayfa açılışında karşılama modalı |
+| `Hero` | Ana başlık / kapak bölümü |
+| `Countdown` | Düğüne kalan süre geri sayımı |
+| `Message` | Davet mesajı |
+| `Timeline` | Gün programı / akış |
+| `DressCode` | Kıyafet kodu bilgisi |
+| `MusicPlayer` | Arka plan müziği kontrolü |
+| `RSVP` | Katılım bildirimi formu |
+| `Contact` | İletişim bilgileri |
 
-## React Compiler
+## Teknoloji Yığını
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- Framer Motion (animasyonlar)
+- Oxlint (linting)
 
-## Expanding the Oxlint configuration
+## Kurulum
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Bağımlılıkları yükleyin:
+   ```bash
+   npm install
+   ```
+
+2. Geliştirme sunucusunu başlatın:
+   ```bash
+   npm run dev
+   ```
+
+3. Üretim derlemesi almak için:
+   ```bash
+   npm run build
+   ```
+
+4. Derlenen çıktıyı yerelde önizlemek için:
+   ```bash
+   npm run preview
+   ```
